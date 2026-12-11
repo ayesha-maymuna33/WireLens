@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://wirelens-app.vercel.app">🌐 Live Demo</a> •
-  <a href="https://github.com/ayesha-maymuna33/WireLens">💻 GitHub Repository</a>
+  <a href="https://github.com/ayesha-maymuna33/WireLens">💻 GitHub Repository:https://github.com/ayesha-maymuna33/WireLens</a>
 </p>
 
 ---
