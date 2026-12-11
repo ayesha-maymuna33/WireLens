@@ -1,0 +1,6 @@
+{
+  "name": "WireLens",
+  "description": "Network traffic analysis and protocol investigation workbench featuring binary PCAP parsing, Wireshark display filters, multi-layer packet dissection, and TCP stream reassembly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
